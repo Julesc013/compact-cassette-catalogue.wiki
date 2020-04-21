@@ -30,4 +30,4 @@ If you have encountered any errors, your antivirus might still be scanning the p
 
 Congrats, you're all set up!
 
-Follow the [tutorials](https://github.com/Julesc013/compact-cassette-catalogue/wiki/Tutorials) to learn how to do everything in *C3*.
+Review the [basics](https://github.com/Julesc013/compact-cassette-catalogue/wiki/Basics) then follow the [tutorials](https://github.com/Julesc013/compact-cassette-catalogue/wiki/Tutorials) to learn how to do everything in *C3*.
