@@ -1,3 +1,5 @@
 navigation,
 parts of the program,
-how to use files
+HOW TO INTERACT WITH FILES
+
+how to launch the program (it is portable not installed).
