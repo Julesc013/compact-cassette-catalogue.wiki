@@ -46,6 +46,3 @@ And much more information can be stored about the **recordings** on each side, i
 - Contents
 
 You can even **catalogue your tape decks** (including their specifications).
-
-
-**Copyright © 2019 Jules Carboni**
