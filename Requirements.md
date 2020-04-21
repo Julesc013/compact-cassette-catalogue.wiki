@@ -1,5 +1,5 @@
 
-## System requirements.
+## System Requirements
 
 #### Minimum
 - Windows Vista SP2 or higher (32-bit or 64-bit).
