@@ -1,5 +1,5 @@
 quick start
 
-download
-run
-create new catalogue
+download,
+run,
+and create new catalogue
