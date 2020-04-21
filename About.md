@@ -1,4 +1,4 @@
-# Compact Cassette Catalogue
+# About C3
 
 **Cataloging application for blank compact cassette tapes.**
 
