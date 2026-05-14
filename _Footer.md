@@ -1,1 +1,1 @@
-**Copyright © 2019-2020 Jules Carboni**
+**Copyright © 2019-2026 Jules Carboni**
